@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,86 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101c3a">
 <title>EE Department | Semester I</title>
-
 <style>
 *{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
-body{
- background:#eef2f8;color:#17233c;padding:16px;
- min-height:100vh;
-}
-.app{
- max-width:650px;margin:auto;background:white;
- border-radius:22px;overflow:hidden;
- box-shadow:0 12px 40px #17233c12;
-}
-.header{
- background:linear-gradient(135deg,#101c3a,#2459bd);
- color:white;padding:27px 18px;text-align:center;
- position:relative;
-}
-.header .tag{
- display:inline-block;background:#ffffff20;
- border:1px solid #ffffff35;padding:5px 12px;
- border-radius:20px;font-size:10px;margin-bottom:12px;
-}
+body{background:#eef2f8;color:#17233c;padding:16px;min-height:100vh}
+.app{max-width:650px;margin:auto;background:white;border-radius:22px;overflow:hidden;box-shadow:0 12px 40px #17233c12}
+.header{background:linear-gradient(135deg,#101c3a,#2459bd);color:white;padding:27px 18px;text-align:center;position:relative}
+.header .tag{display:inline-block;background:#ffffff20;border:1px solid #ffffff35;padding:5px 12px;border-radius:20px;font-size:10px;margin-bottom:12px}
 .header h1{font-size:23px;letter-spacing:1px}
 .header p{font-size:12px;margin-top:8px;color:#dce8ff}
 .controls{padding:18px;background:#f8faff}
-.label{
- font-size:11px;font-weight:800;color:#71809a;
- display:block;margin-bottom:10px;letter-spacing:.7px;
-}
+.label{font-size:11px;font-weight:800;color:#71809a;display:block;margin-bottom:10px;letter-spacing:.7px}
 .groups{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
-.groups button{
- padding:12px;border:1px solid #dce4f0;
- background:white;border-radius:11px;
- color:#53627c;font-weight:bold;cursor:pointer;
- transition:.2s;
-}
-.groups button.active{
- background:#2459bd;color:white;border-color:#2459bd;
- box-shadow:0 5px 13px #2459bd30;
-}
-.days{display:flex;gap:7px;overflow-x:auto;padding-bottom:4px}
-.day{
- min-width:65px;flex:1;padding:11px 5px;
- background:white;border:1px solid #dce4f0;
- border-radius:10px;color:#60708a;font-weight:bold;
- cursor:pointer;transition:.2s;
-}
-.day.active{
- background:#e7efff;border-color:#2459bd;color:#1747a0;
-}
+.groups button{padding:12px;border:1px solid #dce4f0;background:white;border-radius:11px;color:#53627c;font-weight:bold;cursor:pointer;transition:.2s}
+.groups button.active{background:#2459bd;color:white;border-color:#2459bd;box-shadow:0 5px 13px #2459bd30}
+.days{display:flex;gap:7px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.day{min-width:65px;flex:1;padding:11px 5px;background:white;border:1px solid #dce4f0;border-radius:10px;color:#60708a;font-weight:bold;cursor:pointer;transition:.2s}
+.day.active{background:#e7efff;border-color:#2459bd;color:#1747a0}
 button:active{transform:scale(.96)}
-.lunch{
- padding:11px;text-align:center;
- background:#fff7e9;color:#b96a13;
- font-size:12px;font-weight:bold;
-}
-.stats{
- display:grid;grid-template-columns:repeat(3,1fr);
- background:#f0f5ff;padding:16px 5px;
- border-bottom:1px solid #e0e9fa;text-align:center;
-}
+.lunch{padding:11px;text-align:center;background:#fff7e9;color:#b96a13;font-size:12px;font-weight:bold}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);background:#f0f5ff;padding:16px 5px;border-bottom:1px solid #e0e9fa;text-align:center}
 .stats span{display:block;color:#2459bd;font-size:21px;font-weight:bold;margin-bottom:5px}
 .stats small{font-size:10px;color:#71809a}
-.heading{
- display:flex;justify-content:space-between;align-items:center;
- padding:17px 17px 0;
-}
+.heading{display:flex;justify-content:space-between;align-items:center;padding:17px 17px 0}
 .heading h2{font-size:17px;color:#17233c}
 .heading span{font-size:11px;color:#71809a}
 .list{padding:14px 16px 20px;display:flex;flex-direction:column;gap:11px;min-height:230px}
-.card{
- padding:15px;border:1px solid #e8edf5;
- border-left:5px solid #536ee9;border-radius:13px;
- background:white;animation:appear .25s ease;
-}
+.card{padding:15px;border:1px solid #e8edf5;border-left:5px solid #536ee9;border-radius:13px;background:white;animation:appear .25s ease}
 .card.lab{border-left-color:#0eaa83}
-@keyframes appear{
- from{opacity:0;transform:translateY(6px)}
- to{opacity:1;transform:translateY(0)}
-}
+@keyframes appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 .top{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:10px}
 .time{font-size:12px;color:#75839b;font-weight:bold}
 .badge{font-size:10px;font-weight:bold;padding:5px 9px;border-radius:6px;background:#e9edff;color:#485bd0}
@@ -93,88 +40,65 @@ button:active{transform:scale(.96)}
 .subject{font-size:14px;font-weight:bold;color:#17233c;line-height:1.4}
 .code{font-size:11px;color:#8591a5;margin-top:5px}
 .details{display:grid;gap:7px;margin-top:12px;font-size:11px;color:#63728b}
-.group{
- display:inline-block;padding:3px 7px;border-radius:5px;
- background:#eaf1ff;color:#2459bd;font-weight:bold;
-}
+.group{display:inline-block;padding:3px 7px;border-radius:5px;background:#eaf1ff;color:#2459bd;font-weight:bold}
 .empty{text-align:center;padding:45px 10px;color:#8390a5}
 .footer{text-align:center;padding:18px;background:#f8faff;color:#8793a8;font-size:11px}
 </style>
 </head>
-
 <body>
 <div class="app">
-
 <header class="header">
  <div class="tag">B.TECH • ELECTRICAL ENGINEERING</div>
  <h1>EE DEPARTMENT</h1>
  <p>SEMESTER I | WEEKLY TIMETABLE</p>
  <p>MONDAY – SATURDAY</p>
 </header>
-
 <section class="controls">
  <span class="label">SELECT YOUR GROUP</span>
  <div class="groups">
   <button id="G1" class="active" onclick="selectGroup('G1')">GROUP G1</button>
   <button id="G2" onclick="selectGroup('G2')">GROUP G2</button>
  </div>
-
  <span class="label">SELECT DAY</span>
  <div class="days" id="days"></div>
 </section>
-
 <div class="lunch">🍽 LUNCH BREAK &nbsp; | &nbsp; 13:30 – 14:00</div>
-
 <section class="stats">
  <div><span id="lectures">0h</span><small>LECTURES / WEEK</small></div>
  <div><span id="labs">0h</span><small>LABS / WEEK</small></div>
  <div><span id="total">0h</span><small>TOTAL HOURS</small></div>
 </section>
-
 <div class="heading">
  <h2 id="dayTitle">Monday</h2>
  <span id="classCount">0 Classes</span>
 </div>
-
 <main class="list" id="list"></main>
-
-<footer class="footer">
- EE DEPARTMENT • SEMESTER I<br>
- Weekly Academic Schedule
-</footer>
+<footer class="footer">EE DEPARTMENT • SEMESTER I<br>Weekly Academic Schedule</footer>
 </div>
-
 <script>
 let currentGroup="G1";
 let currentDay="Mon";
-
-const dayNames={
- Mon:"Monday",Tue:"Tuesday",Wed:"Wednesday",
- Thu:"Thursday",Fri:"Friday",Sat:"Saturday"
-};
+const dayNames={Mon:"Monday",Tue:"Tuesday",Wed:"Wednesday",Thu:"Thursday",Fri:"Friday",Sat:"Saturday"};
+// Fixed: the day order array was missing in the original code.
+const dayOrder=["Mon","Tue","Wed","Thu","Fri","Sat"];
 
 const data=[
-
-// MONDAY
 {d:"Mon",t:"10:30–11:30",g:"G1",code:"100112P",c:"Programming for Problem Solving Lab",ty:"Lab",v:"Language Lab",f:"Mr. Arun Kumar",ta:"—",h:1},
 {d:"Mon",t:"12:30–13:30",g:"All",code:"100101",c:"Communication Skills",ty:"Lecture",v:"Room 3",f:"Mr. Shahid Raza",ta:"—",h:1},
 {d:"Mon",t:"14:00–16:00",g:"G1",code:"100106P",c:"Basic Electrical Engineering Lab",ty:"Lab",v:"Electrical Lab",f:"Mr. Jitendra Kumar",ta:"Mr. Manish Kumar",h:2},
 {d:"Mon",t:"14:00–16:00",g:"G2",code:"100104P",c:"Engineering Physics Lab",ty:"Lab",v:"Physics Lab",f:"Dr. Mukesh Kumar Pandey",ta:"Mr. Santu Kumar",h:2},
 {d:"Mon",t:"16:00–17:00",g:"All",code:"100101",c:"Communication Skills",ty:"Lecture",v:"Room 3",f:"Mr. Shahid Raza",ta:"—",h:1},
 
-// TUESDAY
 {d:"Tue",t:"10:30–12:30",g:"G1",code:"100112P",c:"Programming for Problem Solving Lab",ty:"Lab",v:"Language Lab",f:"Mr. Arun Kumar",ta:"Mr. Ravi Kumar",h:2},
 {d:"Tue",t:"14:00–15:00",g:"All",code:"100104",c:"Engineering Physics",ty:"Lecture",v:"Room 12",f:"Dr. Mukesh Kumar Pandey",ta:"—",h:1},
 {d:"Tue",t:"15:00–17:00",g:"G1",code:"100101P",c:"Communication Skills Lab",ty:"Lab",v:"Language Lab",f:"Mr. Shahid Raza",ta:"Mr. Suraj Kumar",h:2},
 {d:"Tue",t:"15:00–17:00",g:"G2",code:"100113P",c:"Sports/Yoga/NCC/NSS",ty:"Lab",v:"Room 14",f:"Mr. Sanat",ta:"Mr. Pradeep Singh",h:2},
 
-// WEDNESDAY
 {d:"Wed",t:"11:30–12:30",g:"All",code:"100102",c:"Engineering Mathematics-I",ty:"Lecture",v:"Room 2",f:"Dr. Matiram Das",ta:"—",h:1},
 {d:"Wed",t:"14:00–15:00",g:"All",code:"100105",c:"Introduction to AI",ty:"Lecture",v:"Room 14",f:"Mrs. Priti Kumari",ta:"—",h:1},
 {d:"Wed",t:"15:00–16:00",g:"All",code:"100106",c:"Basic Electrical Engineering",ty:"Lecture",v:"Room 2",f:"Mr. Jitendra Kumar",ta:"—",h:1},
 {d:"Wed",t:"16:00–17:00",g:"All",code:"100104",c:"Engineering Physics",ty:"Lecture",v:"Room 2",f:"Dr. Mukesh Kumar Pandey",ta:"—",h:1},
 
-// THURSDAY
 {d:"Thu",t:"10:30–11:30",g:"All",code:"100105",c:"Introduction to AI",ty:"Lecture",v:"Room 2",f:"Mrs. Priti Kumari",ta:"—",h:1},
 {d:"Thu",t:"11:30–12:30",g:"G2",code:"100112P",c:"Programming for Problem Solving Lab",ty:"Lab",v:"Language Lab",f:"Mr. Arun Kumar",ta:"Mr. Ravi Kumar",h:1},
 {d:"Thu",t:"12:30–13:30",g:"G2",code:"100112P",c:"Programming for Problem Solving Lab",ty:"Lab",v:"Project and Simulation Lab",f:"Mr. Arun Kumar",ta:"—",h:1},
@@ -182,12 +106,10 @@ const data=[
 {d:"Thu",t:"15:00–17:00",g:"G1",code:"100113P",c:"Sports/Yoga/NCC/NSS",ty:"Lab",v:"Room 14",f:"Mr. Sanat",ta:"Mr. Pradeep Singh",h:2},
 {d:"Thu",t:"15:00–17:00",g:"G2",code:"100101P",c:"Communication Skills Lab",ty:"Lab",v:"Language Lab",f:"Mr. Shahid Raza",ta:"Mr. Suraj Kumar",h:2},
 
-// FRIDAY
 {d:"Fri",t:"10:30–12:30",g:"G1",code:"100104P",c:"Engineering Physics Lab",ty:"Lab",v:"Physics Lab",f:"Dr. Mukesh Kumar Pandey",ta:"Mr. Santu Kumar",h:2},
 {d:"Fri",t:"12:30–13:30",g:"All",code:"100105",c:"Introduction to AI",ty:"Lecture",v:"Room 2",f:"Mrs. Priti Kumari",ta:"—",h:1},
 {d:"Fri",t:"15:00–17:00",g:"G2",code:"100106P",c:"Basic Electrical Engineering Lab",ty:"Lab",v:"Electrical Lab",f:"Mr. Jitendra Kumar",ta:"Mr. Manish Kumar",h:2},
 
-// SATURDAY
 {d:"Sat",t:"10:30–11:30",g:"All",code:"100104",c:"Engineering Physics",ty:"Lecture",v:"Room 2",f:"Dr. Mukesh Kumar Pandey",ta:"—",h:1},
 {d:"Sat",t:"11:30–12:30",g:"All",code:"100102",c:"Engineering Mathematics-I",ty:"Lecture",v:"Room 2",f:"Dr. Matiram Das",ta:"—",h:1},
 {d:"Sat",t:"12:30–13:30",g:"All",code:"100106",c:"Basic Electrical Engineering",ty:"Lecture",v:"Room 2",f:"Mr. Jitendra Kumar",ta:"—",h:1},
@@ -195,93 +117,61 @@ const data=[
 {d:"Sat",t:"16:00–17:00",g:"All",code:"100102",c:"Engineering Mathematics-I",ty:"Lecture",v:"Room 2",f:"Dr. Matiram Das",ta:"—",h:1}
 ];
 
-// Vibration and beep feedback
 let audioContext;
-
 function feedback(){
  if(navigator.vibrate) navigator.vibrate(35);
-
  try{
   const AudioCtx=window.AudioContext||window.webkitAudioContext;
   if(!AudioCtx)return;
-
-  if(!audioContext) audioContext=new AudioCtx();
-  if(audioContext.state==="suspended") audioContext.resume();
-
+  if(!audioContext)audioContext=new AudioCtx();
+  if(audioContext.state==="suspended")audioContext.resume();
   const oscillator=audioContext.createOscillator();
   const gain=audioContext.createGain();
-
-  oscillator.connect(gain);
-  gain.connect(audioContext.destination);
-
-  oscillator.frequency.value=850;
-  oscillator.type="sine";
+  oscillator.connect(gain);gain.connect(audioContext.destination);
+  oscillator.frequency.value=850;oscillator.type="sine";
   gain.gain.setValueAtTime(0.08,audioContext.currentTime);
   gain.gain.exponentialRampToValueAtTime(0.001,audioContext.currentTime+0.09);
-
-  oscillator.start();
-  oscillator.stop(audioContext.currentTime+0.09);
+  oscillator.start();oscillator.stop(audioContext.currentTime+0.09);
  }catch(e){}
 }
-
 function makeDays(){
- document.getElementById("days").innerHTML=days.map(d=>
- `<button class="day ${d===currentDay?"active":""}"
- onclick="selectDay('${d}')">${dayNames[d].slice(0,3)}</button>`
+ document.getElementById("days").innerHTML=dayOrder.map(d=>
+ `<button type="button" class="day ${d===currentDay?"active":""}" onclick="selectDay('${d}')">${dayNames[d].slice(0,3)}</button>`
  ).join("");
 }
-
 function selectGroup(g){
- currentGroup=g;
- feedback();
-
+ currentGroup=g;feedback();
  document.getElementById("G1").classList.toggle("active",g==="G1");
  document.getElementById("G2").classList.toggle("active",g==="G2");
-
  render();
 }
-
 function selectDay(d){
- currentDay=d;
- feedback();
- makeDays();
- render();
+ currentDay=d;feedback();makeDays();render();
 }
-
 function render(){
  const weekly=data.filter(i=>i.g==="All"||i.g===currentGroup);
-
  const lectureHours=weekly.filter(i=>i.ty==="Lecture").reduce((a,b)=>a+b.h,0);
  const labHours=weekly.filter(i=>i.ty==="Lab").reduce((a,b)=>a+b.h,0);
-
  document.getElementById("lectures").textContent=lectureHours+"h";
  document.getElementById("labs").textContent=labHours+"h";
  document.getElementById("total").textContent=(lectureHours+labHours)+"h";
 
- const today=data.filter(i=>
- i.d===currentDay&&(i.g==="All"||i.g===currentGroup)
- );
-
+ const today=data.filter(i=>i.d===currentDay&&(i.g==="All"||i.g===currentGroup));
  document.getElementById("dayTitle").textContent=dayNames[currentDay];
  document.getElementById("classCount").textContent=today.length+" Classes";
-
  const list=document.getElementById("list");
-
  if(!today.length){
- list.innerHTML='<div class="empty">🎉 No classes scheduled!</div>';
- return;
+  list.innerHTML='<div class="empty">🎉 No classes scheduled!</div>';
+  return;
  }
-
  list.innerHTML=today.map(i=>`
  <article class="card ${i.ty==="Lab"?"lab":""}">
   <div class="top">
    <span class="time">🕒 ${i.t}</span>
    <span class="badge">${i.ty}</span>
   </div>
-
   <h3 class="subject">${i.c}</h3>
   <div class="code">Subject Code: ${i.code}</div>
-
   <div class="details">
    <div>👥 Group: <span class="group">${i.g==="All"?"Whole Class":i.g}</span></div>
    <div>📍 Venue: ${i.v}</div>
@@ -289,13 +179,10 @@ function render(){
    ${i.ta!=="—"?`<div>👥 TA: ${i.ta}</div>`:""}
    <div>⏱ Duration: ${i.h} Hour(s)</div>
   </div>
- </article>
- `).join("");
+ </article>`).join("");
 }
-
 makeDays();
 render();
-
 </script>
 </body>
 </html>
